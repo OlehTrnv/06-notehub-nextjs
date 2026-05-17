@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { fetchNotes } from "@/lib/api/api";
+import { fetchNotes } from "@/lib/api";
 import NoteList from "@/components/NoteList/NoteList";
 import SearchBox from "@/components/SearchBox/SearchBox";
 import css from "@/app/page.module.css";

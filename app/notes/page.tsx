@@ -5,7 +5,7 @@ import {
 } from "@tanstack/react-query";
 import css from "./NotesPage.module.css";
 import NotesClient from "./Notes.client";
-import { fetchNotes } from "@/lib/api/api";
+import { fetchNotes } from "@/lib/api";
 
 export default async function Notes() {
   const queryClient = new QueryClient();
